@@ -35,7 +35,7 @@ import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
-from . import annotations, config, indexer, queries, sampling
+from . import annotations, config, indexer, queries, sampling, testset, trainset
 from .annotations import Conflict
 from .config import FRONTEND_DIR
 from .zst_reader import to_int
@@ -143,6 +143,29 @@ class Handler(BaseHTTPRequestHandler):
             # --- annotation sample
             ("GET", "/api/sample"): lambda: sampling.get_sample(q.get("annotator", "")),
             ("POST", "/api/sample"): lambda: sampling.create_sample(self.read_json(), q.get("force") == "1"),
+
+            # --- isolated test set builder
+            ("GET", "/api/testset/status"): lambda: testset.get_status(to_int(q.get("target"), 8)),
+            ("GET", "/api/testset/next"): lambda: testset.next_comment(
+                q.get("sub", ""), to_int(q.get("target"), 8), q.get("war_only", "1") != "0"),
+            ("POST", "/api/testset/label"): lambda: testset.save_label(self.read_json()),
+            ("POST", "/api/testset/skip"): lambda: testset.skip_comment(self.read_json()),
+            ("DELETE", "/api/testset/label"): lambda: testset.delete_label(
+                q.get("comment_id", ""), to_int(q.get("target"), 8)),
+
+            # --- train / active learning & hunt builder
+            ("GET", "/api/trainset/status"): lambda: trainset.get_status(to_int(q.get("target_rare"), 25)),
+            ("GET", "/api/trainset/csv_next"): lambda: trainset.next_from_csv(
+                q.get("mode", "uncertain"), q.get("sub", ""), to_int(q.get("target_rare"), 25)),
+            ("GET", "/api/trainset/hunt"): lambda: trainset.hunt_comment(
+                q.get("q", ""), q.get("preset", ""), q.get("sub", ""),
+                q.get("war_only", "1") != "0", to_int(q.get("target_rare"), 25)),
+            ("GET", "/api/trainset/pick"): lambda: trainset.pick_comment(
+                q.get("sub", ""), q.get("comment_id", ""), to_int(q.get("target_rare"), 25)),
+            ("POST", "/api/trainset/label"): lambda: trainset.save_label(self.read_json()),
+            ("POST", "/api/trainset/skip"): lambda: trainset.skip_comment(self.read_json()),
+            ("DELETE", "/api/trainset/label"): lambda: trainset.delete_label(
+                q.get("comment_id", ""), to_int(q.get("target_rare"), 25)),
 
             # --- Reddit data
             ("GET", "/api/subreddits"): lambda: [

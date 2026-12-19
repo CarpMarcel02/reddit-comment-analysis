@@ -1,0 +1,140 @@
+/* Test Set builder page (#/test) */
+
+.ts-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ts-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ts-target-input {
+  width: 60px;
+  padding: 4px 6px;
+}
+
+.ts-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0;
+}
+
+.ts-big-bar {
+  flex: 1;
+  height: 12px;
+}
+
+.ts-big-countdown {
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.ts-sub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.ts-sub-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid var(--border, #d8dee4);
+  border-radius: 8px;
+  background: var(--card, #fff);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.ts-sub-tile:hover:not(:disabled) {
+  border-color: var(--accent, #2563eb);
+}
+
+.ts-sub-tile.active {
+  border-color: var(--accent, #2563eb);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.18);
+}
+
+.ts-sub-tile.is-done {
+  background: rgba(48, 164, 108, 0.08);
+  border-color: rgba(48, 164, 108, 0.45);
+}
+
+.ts-sub-tile:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ts-sub-name {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.ts-sub-count.rem {
+  font-weight: 700;
+  font-size: 13px;
+  color: #d97706;
+}
+
+.ts-sub-count.done {
+  font-weight: 700;
+  font-size: 13px;
+  color: #16a34a;
+}
+
+.ts-class-row {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border, #e5e7eb);
+  align-items: center;
+}
+
+.ts-class-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ts-skip-btn {
+  border-color: #cbd5e1;
+}
+
+.ts-skip-btn:hover {
+  background: #f1f5f9;
+}
+
+.ts-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ts-recent-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.025);
+}
+
+.ts-recent-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

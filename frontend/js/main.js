@@ -16,6 +16,8 @@ import { viewPost } from './pages/post.js';
 import { viewLabels } from './pages/labels.js';
 import { viewAnnotations } from './pages/annotations.js';
 import { viewSample } from './pages/sample.js';
+import { viewTestSet } from './pages/testset.js';
+import { viewTrainSet } from './pages/trainset.js';
 
 function setActiveNav(name) {
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === name));
@@ -28,6 +30,8 @@ function route() {
   window.scrollTo(0, 0);
   const p = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   if (p[0] === 'sample') { setActiveNav('sample'); return viewSample(); }
+  if (p[0] === 'test') { setActiveNav('test'); return viewTestSet(); }
+  if (p[0] === 'train') { setActiveNav('train'); return viewTrainSet(); }
   if (p[0] === 'labels') { setActiveNav('labels'); return viewLabels(); }
   if (p[0] === 'annotations') { setActiveNav('annotations'); return viewAnnotations(); }
   setActiveNav('home');

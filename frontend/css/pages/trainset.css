@@ -1,0 +1,168 @@
+/* Train / Active Learning & Hunt page (#/train) */
+
+.tr-cls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.tr-cls-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  border: 1px solid var(--border, #d8dee4);
+  border-radius: 8px;
+  background: var(--card, #fff);
+}
+
+.tr-cls-card.is-done {
+  background: rgba(48, 164, 108, 0.08);
+  border-color: rgba(48, 164, 108, 0.45);
+}
+
+.tr-cls-top {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+}
+
+.tr-cls-num {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.tr-cls-num.rem {
+  color: #d97706;
+}
+
+.tr-cls-num.done {
+  color: #16a34a;
+}
+
+.tr-cls-bar {
+  height: 7px;
+}
+
+.tr-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  margin-top: 10px;
+}
+
+.tr-matrix th,
+.tr-matrix td {
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--border, #e5e7eb);
+  text-align: right;
+}
+
+.tr-matrix th:first-child,
+.tr-matrix td:first-child {
+  text-align: left;
+}
+
+.tr-matrix-row {
+  cursor: pointer;
+}
+
+.tr-matrix-row:hover td {
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.tr-matrix-row.active td {
+  background: rgba(37, 99, 235, 0.12);
+}
+
+.tr-zero {
+  color: #dc2626;
+  font-weight: 700;
+  background: rgba(220, 38, 38, 0.06);
+}
+
+.tr-partial {
+  color: #b45309;
+  font-weight: 600;
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.tr-done-cell {
+  color: #15803d;
+  font-weight: 700;
+  background: rgba(48, 164, 108, 0.1);
+}
+
+.tr-subtabs {
+  margin-bottom: 12px;
+}
+
+.tr-ctrl-row {
+  margin-top: 8px;
+  align-items: center;
+}
+
+.tr-select {
+  padding: 6px 8px;
+  border: 1px solid var(--border, #d8dee4);
+  border-radius: 6px;
+  background: var(--card, #fff);
+  font-size: 13px;
+}
+
+.tr-query-input {
+  flex: 1;
+  min-width: 240px;
+  padding: 6px 10px;
+  border: 1px solid var(--border, #d8dee4);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.tr-match-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.18);
+  color: #92400e;
+  font-weight: 600;
+  font-size: 11.5px;
+}
+
+.tr-hint-box {
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.06);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.tr-hint-title {
+  margin-bottom: 8px;
+}
+
+.tr-prob-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px 14px;
+}
+
+.tr-prob-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.tr-prob-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tr-prob-bar {
+  height: 6px;
+}
