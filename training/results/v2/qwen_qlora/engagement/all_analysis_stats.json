@@ -1,0 +1,541 @@
+{
+  "rq1_models": {
+    "TF-IDF v1": {
+      "version": "v1",
+      "test_metrics": {
+        "n": 28,
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.2690217391304348,
+        "kappa": 0.11111111111111116,
+        "weighted_f1": 0.6436,
+        "binary_propaganda": {
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2
+        }
+      },
+      "val_metrics": {
+        "n": 12,
+        "accuracy": 0.75,
+        "macro_f1": 0.3771929824561403,
+        "kappa": 0.33333333333333337
+      },
+      "per_class": {
+        "Neutral": {
+          "precision": 0.7308,
+          "recall": 0.95,
+          "f1": 0.8261,
+          "support": 20
+        },
+        "Name Calling": {
+          "precision": 0.5,
+          "recall": 0.1667,
+          "f1": 0.25,
+          "support": 6
+        },
+        "Whataboutism": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "Appeal to Fear": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      }
+    },
+    "DeBERTa v1": {
+      "version": "v1",
+      "test_metrics": {
+        "n": 28,
+        "accuracy": 0.6428571428571429,
+        "macro_f1": 0.3028846153846154,
+        "kappa": 0.1788856304985338,
+        "weighted_f1": 0.6346,
+        "binary_propaganda": {
+          "precision": 0.375,
+          "recall": 0.375,
+          "f1": 0.375
+        }
+      },
+      "val_metrics": {
+        "n": 12,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.2,
+        "kappa": 0.0
+      },
+      "per_class": {
+        "Neutral": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 20
+        },
+        "Name Calling": {
+          "precision": 0.4286,
+          "recall": 0.5,
+          "f1": 0.4615,
+          "support": 6
+        },
+        "Whataboutism": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "Appeal to Fear": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      }
+    },
+    "Qwen2.5 v1": {
+      "version": "v1",
+      "test_metrics": {
+        "n": 28,
+        "accuracy": 0.9285714285714286,
+        "macro_f1": 0.7182692307692308,
+        "kappa": 0.8357771260997068,
+        "weighted_f1": 0.9121,
+        "binary_propaganda": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        }
+      },
+      "val_metrics": {
+        "n": 12,
+        "accuracy": 0.8333333333333334,
+        "macro_f1": 0.4722222222222222,
+        "kappa": 0.6
+      },
+      "per_class": {
+        "Neutral": {
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1": 0.95,
+          "support": 20
+        },
+        "Name Calling": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "support": 6
+        },
+        "Whataboutism": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "Appeal to Fear": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      }
+    },
+    "TF-IDF v2": {
+      "version": "v2",
+      "test_metrics": {
+        "n": 59,
+        "accuracy": 0.6440677966101694,
+        "macro_f1": 0.4277504105090312,
+        "kappa": 0.17234468937875747,
+        "weighted_f1": 0.6625,
+        "binary_propaganda": {
+          "precision": 0.2778,
+          "recall": 0.3846,
+          "f1": 0.3226
+        }
+      },
+      "val_metrics": {
+        "n": 12,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.45588235294117646,
+        "kappa": 0.2941176470588236
+      },
+      "per_class": {
+        "Neutral": {
+          "precision": 0.8049,
+          "recall": 0.7174,
+          "f1": 0.7586,
+          "support": 46
+        },
+        "Name Calling": {
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1": 0.3333,
+          "support": 9
+        },
+        "Whataboutism": {
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1": 0.2857,
+          "support": 3
+        },
+        "Appeal to Fear": {
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333,
+          "support": 1
+        }
+      }
+    },
+    "DeBERTa v2": {
+      "version": "v2",
+      "test_metrics": {
+        "n": 59,
+        "accuracy": 0.7796610169491526,
+        "macro_f1": 0.21904761904761905,
+        "kappa": 0.0,
+        "weighted_f1": 0.6831,
+        "binary_propaganda": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "val_metrics": {
+        "n": 12,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.2,
+        "kappa": 0.0
+      },
+      "per_class": {
+        "Neutral": {
+          "precision": 0.7797,
+          "recall": 1.0,
+          "f1": 0.8762,
+          "support": 46
+        },
+        "Name Calling": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 9
+        },
+        "Whataboutism": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "Appeal to Fear": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      }
+    },
+    "Qwen2.5 v2": {
+      "version": "v2",
+      "test_metrics": {
+        "n": 59,
+        "accuracy": 0.7796610169491526,
+        "macro_f1": 0.6212885154061625,
+        "kappa": 0.509277031349968,
+        "weighted_f1": 0.798,
+        "binary_propaganda": {
+          "precision": 0.5,
+          "recall": 0.7692,
+          "f1": 0.6061
+        }
+      },
+      "val_metrics": {
+        "n": 12,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.33088235294117646,
+        "kappa": 0.28358208955223885
+      },
+      "per_class": {
+        "Neutral": {
+          "precision": 0.9231,
+          "recall": 0.7826,
+          "f1": 0.8471,
+          "support": 46
+        },
+        "Name Calling": {
+          "precision": 0.5833,
+          "recall": 0.7778,
+          "f1": 0.6667,
+          "support": 9
+        },
+        "Whataboutism": {
+          "precision": 0.5,
+          "recall": 0.6667,
+          "f1": 0.5714,
+          "support": 3
+        },
+        "Appeal to Fear": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "support": 1
+        }
+      }
+    }
+  },
+  "rq2_moderation": {
+    "strict_pct": 8.15,
+    "strict_n": 270,
+    "partisan_pct": 19.97,
+    "partisan_n": 596,
+    "chi2": 18.1834,
+    "p": 2.00616389174488e-05,
+    "by_subreddit": {
+      "AskARussian": {
+        "group": "Russian / Mixed",
+        "n": 135,
+        "n_prop": 32,
+        "pct_prop": 23.7,
+        "counts": {
+          "Neutral": 103,
+          "Name Calling": 26,
+          "Whataboutism": 4,
+          "Appeal to Fear": 2
+        }
+      },
+      "CredibleDefense": {
+        "group": "Strict Moderation",
+        "n": 135,
+        "n_prop": 9,
+        "pct_prop": 6.67,
+        "counts": {
+          "Neutral": 126,
+          "Name Calling": 8,
+          "Whataboutism": 1,
+          "Appeal to Fear": 0
+        }
+      },
+      "NonCredibleDefense": {
+        "group": "Satire (NCD)",
+        "n": 134,
+        "n_prop": 19,
+        "pct_prop": 14.18,
+        "counts": {
+          "Neutral": 115,
+          "Name Calling": 14,
+          "Whataboutism": 2,
+          "Appeal to Fear": 3
+        }
+      },
+      "UkraineRussiaReport": {
+        "group": "Russian / Mixed",
+        "n": 62,
+        "n_prop": 12,
+        "pct_prop": 19.35,
+        "counts": {
+          "Neutral": 50,
+          "Name Calling": 6,
+          "Whataboutism": 3,
+          "Appeal to Fear": 3
+        }
+      },
+      "UkrainianConflict": {
+        "group": "Pro-Ukraine",
+        "n": 133,
+        "n_prop": 24,
+        "pct_prop": 18.05,
+        "counts": {
+          "Neutral": 109,
+          "Name Calling": 19,
+          "Whataboutism": 4,
+          "Appeal to Fear": 1
+        }
+      },
+      "geopolitics": {
+        "group": "Strict Moderation",
+        "n": 135,
+        "n_prop": 13,
+        "pct_prop": 9.63,
+        "counts": {
+          "Neutral": 122,
+          "Name Calling": 5,
+          "Whataboutism": 3,
+          "Appeal to Fear": 5
+        }
+      },
+      "russia": {
+        "group": "Russian / Mixed",
+        "n": 133,
+        "n_prop": 20,
+        "pct_prop": 15.04,
+        "counts": {
+          "Neutral": 113,
+          "Name Calling": 14,
+          "Whataboutism": 5,
+          "Appeal to Fear": 1
+        }
+      },
+      "ukraine": {
+        "group": "Pro-Ukraine",
+        "n": 133,
+        "n_prop": 31,
+        "pct_prop": 23.31,
+        "counts": {
+          "Neutral": 102,
+          "Name Calling": 22,
+          "Whataboutism": 4,
+          "Appeal to Fear": 5
+        }
+      }
+    }
+  },
+  "rq3_before_after": {
+    "before_n": 500,
+    "before_prop_pct": 14.6,
+    "before_counts": {
+      "Neutral": 427,
+      "Name Calling": 51,
+      "Whataboutism": 15,
+      "Appeal to Fear": 7
+    },
+    "after_n": 500,
+    "after_prop_pct": 17.4,
+    "after_counts": {
+      "Neutral": 413,
+      "Name Calling": 63,
+      "Whataboutism": 11,
+      "Appeal to Fear": 13
+    },
+    "chi2_binary": 1.2574,
+    "p_binary": 0.262136130122478,
+    "chi2_4class": 3.9119,
+    "p_4class": 0.2711385266676823
+  },
+  "rq4_sarcasm": {
+    "v2_test_accuracy": {
+      "TF-IDF v2": {
+        "ncd_correct": 2,
+        "ncd_total": 4,
+        "ncd_acc": 0.5,
+        "other_correct": 36,
+        "other_total": 55,
+        "other_acc": 0.6545
+      },
+      "DeBERTa v2": {
+        "ncd_correct": 3,
+        "ncd_total": 4,
+        "ncd_acc": 0.75,
+        "other_correct": 43,
+        "other_total": 55,
+        "other_acc": 0.7818
+      },
+      "Qwen2.5 v2": {
+        "ncd_correct": 3,
+        "ncd_total": 4,
+        "ncd_acc": 0.75,
+        "other_correct": 43,
+        "other_total": 55,
+        "other_acc": 0.7818
+      }
+    },
+    "unlabelled_ncd_mean_conf": 0.8796,
+    "unlabelled_other_mean_conf": 0.8799,
+    "unlabelled_conf_p": 0.24848778922318038
+  },
+  "engagement_summary": [
+    {
+      "class": "Neutral",
+      "n": 840,
+      "pct_of_total": 84.0,
+      "score_median": 3.0,
+      "score_q25": 1.0,
+      "score_q75": 10.0,
+      "score_mean": 11.12,
+      "score_std": 43.88,
+      "pct_score_le_0": 10.83,
+      "pct_score_lt_0": 6.55,
+      "pct_score_ge_10": 25.48,
+      "n_controversial": 49,
+      "pct_controversial": 5.83
+    },
+    {
+      "class": "All Propaganda",
+      "n": 160,
+      "pct_of_total": 16.0,
+      "score_median": 2.0,
+      "score_q25": 1.0,
+      "score_q75": 7.25,
+      "score_mean": 8.17,
+      "score_std": 22.54,
+      "pct_score_le_0": 17.5,
+      "pct_score_lt_0": 9.38,
+      "pct_score_ge_10": 21.25,
+      "n_controversial": 9,
+      "pct_controversial": 5.62
+    },
+    {
+      "class": "Name Calling",
+      "n": 114,
+      "pct_of_total": 11.4,
+      "score_median": 2.0,
+      "score_q25": 1.0,
+      "score_q75": 8.0,
+      "score_mean": 8.92,
+      "score_std": 25.56,
+      "pct_score_le_0": 17.54,
+      "pct_score_lt_0": 12.28,
+      "pct_score_ge_10": 22.81,
+      "n_controversial": 8,
+      "pct_controversial": 7.02
+    },
+    {
+      "class": "Whataboutism",
+      "n": 26,
+      "pct_of_total": 2.6,
+      "score_median": 2.0,
+      "score_q25": 0.25,
+      "score_q75": 4.0,
+      "score_mean": 5.08,
+      "score_std": 12.55,
+      "pct_score_le_0": 26.92,
+      "pct_score_lt_0": 3.85,
+      "pct_score_ge_10": 11.54,
+      "n_controversial": 1,
+      "pct_controversial": 3.85
+    },
+    {
+      "class": "Appeal to Fear",
+      "n": 20,
+      "pct_of_total": 2.0,
+      "score_median": 3.5,
+      "score_q25": 1.0,
+      "score_q75": 8.5,
+      "score_mean": 7.9,
+      "score_std": 11.84,
+      "pct_score_le_0": 5.0,
+      "pct_score_lt_0": 0.0,
+      "pct_score_ge_10": 25.0,
+      "n_controversial": 0,
+      "pct_controversial": 0.0
+    }
+  ],
+  "engagement_tests": {
+    "mann_whitney_score_prop_vs_neu": {
+      "U": 58976.5,
+      "p": 0.013556264038207455,
+      "rank_biserial_r": 0.1224
+    },
+    "kruskal_wallis_score_4class": {
+      "H": 9.0677,
+      "p": 0.028404564617088263
+    },
+    "chi2_downvoted_le0_prop_vs_neu": {
+      "chi2": 5.0795,
+      "p": 0.024210739000036605
+    },
+    "chi2_controversial_prop_vs_neu": {
+      "chi2": 0.0,
+      "p": 1.0
+    }
+  }
+}

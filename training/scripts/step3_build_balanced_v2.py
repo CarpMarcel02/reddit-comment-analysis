@@ -31,9 +31,10 @@ import sqlite3
 import sys
 from collections import Counter, defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(SCRIPTS_DIR))
 sys.path.insert(0, ROOT)
-sys.path.insert(0, os.path.join(ROOT, "training"))
+sys.path.insert(0, SCRIPTS_DIR)
 
 from backend.config import ANNOT_DIR, LABELS_FILE, SAMPLE_FILE                # noqa: E402
 from backend.indexer import db_path, parse_date                               # noqa: E402

@@ -34,7 +34,7 @@ import sqlite3
 import sys
 from collections import Counter, defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 
 from backend.config import ANNOTATORS_DIR, LABELS_FILE, SAMPLE_FILE  # noqa: E402

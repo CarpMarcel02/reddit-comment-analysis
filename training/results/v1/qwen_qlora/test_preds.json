@@ -1,0 +1,430 @@
+{
+ "metrics": {
+  "n": 28,
+  "accuracy": 0.9285714285714286,
+  "macro_f1": 0.7182692307692308,
+  "kappa": 0.8357771260997068
+ },
+ "preds": [
+  {
+   "comment_id": "htpx06j",
+   "subreddit": "AskARussian",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.5076360106468201,
+   "margin": 0.236174076795578,
+   "entropy": 1.0702596700882883,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.0092961136251688,
+    "Name Calling / Ad Hominem": 0.27146193385124207,
+    "Neutral / Non-propaganda": 0.5076360106468201,
+    "Whataboutism / Distraction": 0.21160592138767242
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "hx8a3wu",
+   "subreddit": "UkrainianConflict",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.9960458874702454,
+   "margin": 0.9928731631953269,
+   "entropy": 0.028307928147853337,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.00048635565326549113,
+    "Name Calling / Ad Hominem": 0.9960458874702454,
+    "Neutral / Non-propaganda": 0.003172724274918437,
+    "Whataboutism / Distraction": 0.00029504517442546785
+   },
+   "gold": "Name Calling / Ad Hominem"
+  },
+  {
+   "comment_id": "hy526e0",
+   "subreddit": "UkrainianConflict",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9982366561889648,
+   "margin": 0.9965376453474164,
+   "entropy": 0.013250398354024272,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.293988407269353e-05,
+    "Name Calling / Ad Hominem": 0.0016990108415484428,
+    "Neutral / Non-propaganda": 0.9982366561889648,
+    "Whataboutism / Distraction": 5.134959064889699e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "gwe9lyr",
+   "subreddit": "ukraine",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.999691367149353,
+   "margin": 0.9994306080916431,
+   "entropy": 0.0029585189072845364,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 7.885520972195081e-06,
+    "Name Calling / Ad Hominem": 0.00026075905770994723,
+    "Neutral / Non-propaganda": 0.999691367149353,
+    "Whataboutism / Distraction": 4.0049148083198816e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "httuf3e",
+   "subreddit": "UkrainianConflict",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9970951080322266,
+   "margin": 0.9949172036722302,
+   "entropy": 0.021590813320002594,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.8867416656576097e-05,
+    "Name Calling / Ad Hominem": 0.002177904359996319,
+    "Neutral / Non-propaganda": 0.9970951080322266,
+    "Whataboutism / Distraction": 0.0007080803625285625
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "j4py70u",
+   "subreddit": "UkraineRussiaReport",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9156209826469421,
+   "margin": 0.8405376374721527,
+   "entropy": 0.3224989686245194,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.0013745077885687351,
+    "Name Calling / Ad Hominem": 0.07508334517478943,
+    "Neutral / Non-propaganda": 0.9156209826469421,
+    "Whataboutism / Distraction": 0.007921178825199604
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "j3mmy8p",
+   "subreddit": "NonCredibleDefense",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.9985644221305847,
+   "margin": 0.997238943586126,
+   "entropy": 0.011289773624965669,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 3.532307891873643e-05,
+    "Name Calling / Ad Hominem": 0.9985644221305847,
+    "Neutral / Non-propaganda": 0.001325478544458747,
+    "Whataboutism / Distraction": 7.478615589207038e-05
+   },
+   "gold": "Name Calling / Ad Hominem"
+  },
+  {
+   "comment_id": "ho1lq0l",
+   "subreddit": "CredibleDefense",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9997925162315369,
+   "margin": 0.9995896085601998,
+   "entropy": 0.001992728899575284,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.3689450497622602e-06,
+    "Name Calling / Ad Hominem": 0.00020290767133701593,
+    "Neutral / Non-propaganda": 0.9997925162315369,
+    "Whataboutism / Distraction": 3.287741947133327e-06
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "ixd8i5r",
+   "subreddit": "AskARussian",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.6920090317726135,
+   "margin": 0.4935794323682785,
+   "entropy": 0.8789725387884673,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.0827101320028305,
+    "Name Calling / Ad Hominem": 0.6920090317726135,
+    "Neutral / Non-propaganda": 0.19842959940433502,
+    "Whataboutism / Distraction": 0.026851268485188484
+   },
+   "gold": "Name Calling / Ad Hominem"
+  },
+  {
+   "comment_id": "ir1n4n5",
+   "subreddit": "CredibleDefense",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9990801811218262,
+   "margin": 0.9981711115106009,
+   "entropy": 0.007412733199506546,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 8.928410352382343e-06,
+    "Name Calling / Ad Hominem": 0.0009090696112252772,
+    "Neutral / Non-propaganda": 0.9990801811218262,
+    "Whataboutism / Distraction": 1.7532845504319994e-06
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "ioqrfw6",
+   "subreddit": "CredibleDefense",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.9999792575836182,
+   "margin": 0.9999662413483748,
+   "entropy": 0.0002602408952791424,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 6.965135526115773e-06,
+    "Name Calling / Ad Hominem": 0.9999792575836182,
+    "Neutral / Non-propaganda": 1.3016235243412666e-05,
+    "Whataboutism / Distraction": 7.339442049669742e-07
+   },
+   "gold": "Name Calling / Ad Hominem"
+  },
+  {
+   "comment_id": "hvvi6i9",
+   "subreddit": "CredibleDefense",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9491509795188904,
+   "margin": 0.9123499169945717,
+   "entropy": 0.23321571686716944,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.0005241449107415974,
+    "Name Calling / Ad Hominem": 0.013523858971893787,
+    "Neutral / Non-propaganda": 0.9491509795188904,
+    "Whataboutism / Distraction": 0.036801062524318695
+   },
+   "gold": "Whataboutism / Distraction"
+  },
+  {
+   "comment_id": "hyd2z4l",
+   "subreddit": "ukraine",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9988011121749878,
+   "margin": 0.997633742284961,
+   "entropy": 0.009428029607356647,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.0114832548424602e-05,
+    "Name Calling / Ad Hominem": 0.0011673698900267482,
+    "Neutral / Non-propaganda": 0.9988011121749878,
+    "Whataboutism / Distraction": 2.141828736057505e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "gprcs9y",
+   "subreddit": "AskARussian",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.9636927247047424,
+   "margin": 0.934559965506196,
+   "entropy": 0.17766773494316626,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.001438605017028749,
+    "Name Calling / Ad Hominem": 0.9636927247047424,
+    "Neutral / Non-propaganda": 0.02913275919854641,
+    "Whataboutism / Distraction": 0.005735903512686491
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "i4nw8z6",
+   "subreddit": "geopolitics",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9961777925491333,
+   "margin": 0.9925893959589303,
+   "entropy": 0.026063808379698263,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 3.107626980636269e-05,
+    "Name Calling / Ad Hominem": 0.003588396590203047,
+    "Neutral / Non-propaganda": 0.9961777925491333,
+    "Whataboutism / Distraction": 0.00020267385116312653
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "i9ao5mr",
+   "subreddit": "russia",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9967898726463318,
+   "margin": 0.9936221658717841,
+   "entropy": 0.02188694080276526,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 3.1067203963175416e-05,
+    "Name Calling / Ad Hominem": 0.003167706774547696,
+    "Neutral / Non-propaganda": 0.9967898726463318,
+    "Whataboutism / Distraction": 1.1439301488280762e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "ioqwsnx",
+   "subreddit": "UkrainianConflict",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9982870221138,
+   "margin": 0.996589065878652,
+   "entropy": 0.012713832769823323,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.2980856809008401e-05,
+    "Name Calling / Ad Hominem": 0.0016979562351480126,
+    "Neutral / Non-propaganda": 0.9982870221138,
+    "Whataboutism / Distraction": 1.9910889932361897e-06
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "il84mzr",
+   "subreddit": "UkraineRussiaReport",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.999228835105896,
+   "margin": 0.998520492692478,
+   "entropy": 0.006546276092272237,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.146782778960187e-05,
+    "Name Calling / Ad Hominem": 0.000708342413417995,
+    "Neutral / Non-propaganda": 0.999228835105896,
+    "Whataboutism / Distraction": 5.1402148528723046e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "iofkl4c",
+   "subreddit": "AskARussian",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9998308420181274,
+   "margin": 0.9996729029226117,
+   "entropy": 0.0016827374667821074,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.0663023886081646e-06,
+    "Name Calling / Ad Hominem": 0.0001579390955157578,
+    "Neutral / Non-propaganda": 0.9998308420181274,
+    "Whataboutism / Distraction": 1.0124970685865264e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "hxhxsx8",
+   "subreddit": "ukraine",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9996606111526489,
+   "margin": 0.9993257746682502,
+   "entropy": 0.00307775334188193,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 1.991937551792944e-06,
+    "Name Calling / Ad Hominem": 0.00033483648439869285,
+    "Neutral / Non-propaganda": 0.9996606111526489,
+    "Whataboutism / Distraction": 2.5596968953323085e-06
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "i0z7acf",
+   "subreddit": "ukraine",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.999660849571228,
+   "margin": 0.9993657760787755,
+   "entropy": 0.003193507313819884,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 4.214375621813815e-06,
+    "Name Calling / Ad Hominem": 0.00029507349245250225,
+    "Neutral / Non-propaganda": 0.999660849571228,
+    "Whataboutism / Distraction": 3.9862628909759223e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "j1swqmk",
+   "subreddit": "UkraineRussiaReport",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9994279742240906,
+   "margin": 0.9988763626315631,
+   "entropy": 0.004940558402308457,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 3.7220715967123397e-06,
+    "Name Calling / Ad Hominem": 0.0005516115925274789,
+    "Neutral / Non-propaganda": 0.9994279742240906,
+    "Whataboutism / Distraction": 1.6690633856342174e-05
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "i0eik9k",
+   "subreddit": "geopolitics",
+   "pred": "Appeal to Fear / Catastrophizing",
+   "confidence": 0.9891291856765747,
+   "margin": 0.9815834411419928,
+   "entropy": 0.06814594830285621,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.9891291856765747,
+    "Name Calling / Ad Hominem": 0.0075457445345819,
+    "Neutral / Non-propaganda": 0.0027782986871898174,
+    "Whataboutism / Distraction": 0.0005468037561513484
+   },
+   "gold": "Appeal to Fear / Catastrophizing"
+  },
+  {
+   "comment_id": "hwn4uk0",
+   "subreddit": "ukraine",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.999190628528595,
+   "margin": 0.9983877237536944,
+   "entropy": 0.00661311302927877,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 2.2560566321772058e-06,
+    "Name Calling / Ad Hominem": 0.0008029047749005258,
+    "Neutral / Non-propaganda": 0.999190628528595,
+    "Whataboutism / Distraction": 4.2189590203634e-06
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "i6voifo",
+   "subreddit": "AskARussian",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.9766460061073303,
+   "margin": 0.9536468386650085,
+   "entropy": 0.11275331051931085,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 2.6886234991252422e-05,
+    "Name Calling / Ad Hominem": 0.9766460061073303,
+    "Neutral / Non-propaganda": 0.022999167442321777,
+    "Whataboutism / Distraction": 0.0003280207747593522
+   },
+   "gold": "Name Calling / Ad Hominem"
+  },
+  {
+   "comment_id": "iwjex40",
+   "subreddit": "CredibleDefense",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9997687935829163,
+   "margin": 0.9995387293311069,
+   "entropy": 0.002174994182641455,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 6.47034994472051e-07,
+    "Name Calling / Ad Hominem": 0.00023006425180938095,
+    "Neutral / Non-propaganda": 0.9997687935829163,
+    "Whataboutism / Distraction": 5.041594022259233e-07
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "hxkwkpr",
+   "subreddit": "UkrainianConflict",
+   "pred": "Neutral / Non-propaganda",
+   "confidence": 0.9116095900535583,
+   "margin": 0.8268993273377419,
+   "entropy": 0.3153482654511474,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 0.00039260723860934377,
+    "Name Calling / Ad Hominem": 0.0847102627158165,
+    "Neutral / Non-propaganda": 0.9116095900535583,
+    "Whataboutism / Distraction": 0.0032875218894332647
+   },
+   "gold": "Neutral / Non-propaganda"
+  },
+  {
+   "comment_id": "hzh0j3j",
+   "subreddit": "russia",
+   "pred": "Name Calling / Ad Hominem",
+   "confidence": 0.9999086856842041,
+   "margin": 0.9998238338521332,
+   "entropy": 0.0009684311093232027,
+   "probs": {
+    "Appeal to Fear / Catastrophizing": 4.224020358378766e-06,
+    "Name Calling / Ad Hominem": 0.9999086856842041,
+    "Neutral / Non-propaganda": 8.485183207085356e-05,
+    "Whataboutism / Distraction": 2.261436065964517e-06
+   },
+   "gold": "Name Calling / Ad Hominem"
+  }
+ ]
+}
