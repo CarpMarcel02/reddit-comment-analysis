@@ -1,0 +1,79 @@
+{
+ "v1_counts": {
+  "train": 86,
+  "val": 12,
+  "test": 28
+ },
+ "extra_kept": {
+  "train_extra": 86,
+  "test_extra": 31
+ },
+ "extra_dropped": {
+  "train_extra": 9,
+  "test_extra": 5
+ },
+ "train_full": {
+  "n": 172,
+  "labels": {
+   "Neutral / Non-propaganda": 91,
+   "Name Calling / Ad Hominem": 35,
+   "Whataboutism / Distraction": 24,
+   "Appeal to Fear / Catastrophizing": 22
+  }
+ },
+ "splits": {
+  "train": {
+   "n": 111,
+   "labels": {
+    "Whataboutism / Distraction": 24,
+    "Neutral / Non-propaganda": 30,
+    "Appeal to Fear / Catastrophizing": 22,
+    "Name Calling / Ad Hominem": 35
+   }
+  },
+  "val": {
+   "n": 12,
+   "labels": {
+    "Appeal to Fear / Catastrophizing": 1,
+    "Name Calling / Ad Hominem": 2,
+    "Neutral / Non-propaganda": 8,
+    "Whataboutism / Distraction": 1
+   }
+  },
+  "test": {
+   "n": 59,
+   "labels": {
+    "Neutral / Non-propaganda": 46,
+    "Whataboutism / Distraction": 3,
+    "Name Calling / Ad Hominem": 9,
+    "Appeal to Fear / Catastrophizing": 1
+   }
+  }
+ },
+ "unlabelled": {
+  "total": 1000,
+  "by_period": {
+   "before": 500,
+   "after": 500
+  },
+  "by_subreddit_before": {
+   "AskARussian": 72,
+   "CredibleDefense": 72,
+   "NonCredibleDefense": 71,
+   "UkrainianConflict": 71,
+   "geopolitics": 72,
+   "russia": 71,
+   "ukraine": 71
+  },
+  "by_subreddit_after": {
+   "AskARussian": 63,
+   "CredibleDefense": 63,
+   "NonCredibleDefense": 63,
+   "UkraineRussiaReport": 62,
+   "UkrainianConflict": 62,
+   "geopolitics": 63,
+   "russia": 62,
+   "ukraine": 62
+  }
+ }
+}

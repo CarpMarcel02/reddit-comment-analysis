@@ -1,0 +1,60 @@
+{
+ "settings": {
+  "out": "data/lora",
+  "max_context": 4,
+  "context_chars": 600,
+  "post_chars": 800,
+  "disagreements": "drop",
+  "val": 0.1,
+  "test": 0.25,
+  "seed": 42,
+  "unlabelled": 0,
+  "unlabelled_seed": "lora-1"
+ },
+ "annotated_comments": 210,
+ "resolution": {
+  "single": 140,
+  "agree": 63,
+  "disagree": 7
+ },
+ "context_from_title_only": [
+  "g91c9u5",
+  "g936xol",
+  "gnqb85q"
+ ],
+ "splits": {
+  "train": {
+   "n": 138,
+   "labels": {
+    "Whataboutism / Distraction": 8,
+    "Neutral / Non-propaganda": 100,
+    "Name Calling / Ad Hominem": 23,
+    "Appeal to Fear / Catastrophizing": 7
+   }
+  },
+  "val": {
+   "n": 19,
+   "labels": {
+    "Neutral / Non-propaganda": 14,
+    "Whataboutism / Distraction": 1,
+    "Appeal to Fear / Catastrophizing": 1,
+    "Name Calling / Ad Hominem": 3
+   }
+  },
+  "test": {
+   "n": 46,
+   "labels": {
+    "Neutral / Non-propaganda": 34,
+    "Appeal to Fear / Catastrophizing": 2,
+    "Name Calling / Ad Hominem": 8,
+    "Whataboutism / Distraction": 2
+   }
+  }
+ },
+ "disagreements": 7,
+ "unlabelled": 0,
+ "prompt_chars": {
+  "median": 1958,
+  "max": 4820
+ }
+}
